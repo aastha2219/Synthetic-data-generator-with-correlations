@@ -1,0 +1,20 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Streamlit
+.streamlit/
+
+# MacOS
+.DS_Store
+
+# Ignore large generated models or synthetic outputs if needed
+# We are currently tracking models/ since it's a small demonstration model
+# models/*.pkl
+# synthetic_data.csv
